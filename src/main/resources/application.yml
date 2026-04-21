@@ -1,0 +1,15 @@
+anthropic:
+  base-url: "https://ark.cn-beijing.volces.com/api/coding"
+  api-key: "15a1d0ba-4a8d-4fd1-a94a-dbb84dd64fb0"
+  model-name: "glm-4.7"
+openai:
+  base-url: "https://ark.cn-beijing.volces.com/api/coding/v3"
+  api-key: "15a1d0ba-4a8d-4fd1-a94a-dbb84dd64fb0"
+  model-name: "glm-4.7"
+
+logging:
+  level:
+    dev.langchain4j: TRACE
+    dev.langchain4j.http.client: TRACE
+    dev.langchain4j.model.anthropic: TRACE
+    dev.langchain4j.http.client.jdk: TRACE
